@@ -1,0 +1,20 @@
+.Login button:hover {
+    background-color: #e67e22;
+}
+.Login button {
+    background-color: #f39c12;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.Login {
+    text-align: center;
+    margin: 40px 0;
+}
